@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "name": "AWS Certified Solutions Architect",
+    "issuer": "Amazon Web Services",
+    "date": "2024",
+    "credentialId": "AWS-CSA-2024-001"
+  },
+  {
+    "id": 2,
+    "name": "Google Cloud Professional ML Engineer",
+    "issuer": "Google Cloud",
+    "date": "2024",
+    "credentialId": "GCP-PMLE-2024-002"
+  },
+  {
+    "id": 3,
+    "name": "Microsoft Azure AI Engineer Associate",
+    "issuer": "Microsoft",
+    "date": "2023",
+    "credentialId": "AZ-AI-102-2023-003"
+  },
+  {
+    "id": 4,
+    "name": "TensorFlow Developer Certificate",
+    "issuer": "TensorFlow",
+    "date": "2023",
+    "credentialId": "TF-DEV-2023-004"
+  }
+]

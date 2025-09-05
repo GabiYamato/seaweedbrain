@@ -1,0 +1,18 @@
+{
+  "hero": {
+    "name": "Ryan Gabriel",
+    "tagline": "AI Researcher, Deep Learning Engineer, and Builder of Intelligent Systems that Push Boundaries.",
+    "subTagline": "Specializing in Biomedical AI, Web & Mobile Development, and Creative Product Design.",
+    "ctaText": "Explore My Work"
+  },
+  "about": {
+    "summary": "I'm Ryan Gabriel, a passionate AI researcher and full-stack developer pursuing Computer Science at IIT BHU. With a deep fascination for artificial intelligence and its applications in healthcare, I specialize in developing intelligent systems that solve real-world problems. My journey spans from building sophisticated neural networks for medical image analysis to creating intuitive web applications that serve thousands of users. I thrive at the intersection of cutting-edge research and practical implementation, constantly pushing the boundaries of what's possible with AI. When I'm not coding or researching, you'll find me mentoring fellow students, leading technical communities, or exploring the latest advancements in machine learning. I believe in the power of technology to transform lives and am committed to building solutions that make a meaningful impact on society.",
+    "highlights": [
+      "Published 2 research papers in international AI conferences",
+      "Led development of biomedical AI systems with 95% accuracy",
+      "Mentored 50+ students in AI/ML and web development",
+      "Winner of Inter-IIT Tech Meet 2024",
+      "Founded and scaled AI/ML club to 200+ members"
+    ]
+  }
+}

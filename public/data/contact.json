@@ -1,0 +1,14 @@
+{
+  "name": "Ryan Gabriel",
+  "email": "ryan.gabriel@example.com",
+  "phone": "+91-9876543210",
+  "location": "Varanasi, India",
+  "social": {
+    "linkedin": "https://linkedin.com/in/ryangabriel",
+    "github": "https://github.com/ryangabriel",
+    "twitter": "https://twitter.com/ryangabriel_ai",
+    "portfolio": "https://ryangabriel.dev"
+  },
+  "resume": "https://drive.google.com/file/d/your-resume-link",
+  "availability": "Open to opportunities"
+}

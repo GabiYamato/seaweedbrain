@@ -1,0 +1,19 @@
+{
+  "categories": {
+    "Languages": [
+      "Python", "JavaScript", "TypeScript", "Java", "C++", "SQL", "R", "MATLAB"
+    ],
+    "Frameworks": [
+      "React", "Next.js", "Node.js", "Express.js", "Django", "Flask", "Spring Boot", "TensorFlow", "PyTorch", "Keras"
+    ],
+    "Databases": [
+      "MongoDB", "PostgreSQL", "MySQL", "Redis", "Neo4j", "Firebase"
+    ],
+    "Tools": [
+      "Git", "Docker", "AWS", "Azure", "Vercel", "Figma", "Postman", "VS Code", "Jupyter", "Google Colab"
+    ],
+    "Core Areas": [
+      "Machine Learning", "Deep Learning", "Computer Vision", "Natural Language Processing", "Data Science", "Web Development", "Mobile Development", "UI/UX Design", "Research & Development"
+    ]
+  }
+}

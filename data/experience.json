@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "company": "Tech Innovations Lab",
+    "role": "AI Research Intern",
+    "timeline": "June 2024 - August 2024",
+    "description": "Developed deep learning models for medical image segmentation, achieving 15% improvement in accuracy over existing methods. Collaborated with cross-functional teams to deploy models in clinical settings.",
+    "location": "San Francisco, CA",
+    "type": "Internship"
+  },
+  {
+    "id": 2,
+    "company": "DataScience Solutions",
+    "role": "Full Stack Developer",
+    "timeline": "January 2024 - May 2024",
+    "description": "Built scalable web applications using React and Node.js, serving 10,000+ users. Implemented real-time data visualization dashboards and optimized database queries for 40% faster performance.",
+    "location": "Remote",
+    "type": "Contract"
+  },
+  {
+    "id": 3,
+    "company": "University Research Lab",
+    "role": "Research Assistant",
+    "timeline": "September 2023 - Present",
+    "description": "Conducting research on biomedical AI applications, published 2 papers in international conferences. Leading development of novel neural architectures for medical diagnosis.",
+    "location": "IIT BHU, Varanasi",
+    "type": "Research"
+  }
+]

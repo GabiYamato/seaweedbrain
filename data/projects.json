@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "title": "Biomedical AI Diagnostic System",
+    "description": "Deep learning model for medical image analysis with 95% accuracy in detecting anomalies. Implemented using PyTorch and deployed with FastAPI.",
+    "techStack": ["Python", "PyTorch", "FastAPI", "OpenCV", "Docker"],
+    "year": "2024",
+    "featured": true,
+    "githubUrl": "https://github.com/ryangabriel/biomedical-ai",
+    "liveUrl": "https://biomedical-ai-demo.vercel.app"
+  },
+  {
+    "id": 2,
+    "title": "Intelligent Task Manager",
+    "description": "AI-powered task management application with natural language processing for smart task categorization and priority prediction.",
+    "techStack": ["Next.js", "TypeScript", "MongoDB", "OpenAI API", "TailwindCSS"],
+    "year": "2024",
+    "featured": true,
+    "githubUrl": "https://github.com/ryangabriel/ai-task-manager",
+    "liveUrl": "https://ai-task-manager.vercel.app"
+  },
+  {
+    "id": 3,
+    "title": "Neural Network Visualization Tool",
+    "description": "Interactive web application for visualizing neural network architectures and training processes in real-time.",
+    "techStack": ["React", "D3.js", "TensorFlow.js", "WebGL", "Python Flask"],
+    "year": "2023",
+    "featured": false,
+    "githubUrl": "https://github.com/ryangabriel/neural-viz",
+    "liveUrl": "https://neural-viz.netlify.app"
+  },
+  {
+    "id": 4,
+    "title": "Smart Campus Navigation",
+    "description": "Mobile app with AR features for campus navigation, integrated with real-time crowd density data and accessibility routing.",
+    "techStack": ["React Native", "ARCore", "Firebase", "Google Maps API", "Node.js"],
+    "year": "2023",
+    "featured": false,
+    "githubUrl": "https://github.com/ryangabriel/campus-nav",
+    "liveUrl": null
+  }
+]

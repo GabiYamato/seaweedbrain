@@ -1,0 +1,28 @@
+[
+  {
+    "id": 1,
+    "institution": "Indian Institute of Technology (BHU), Varanasi",
+    "degree": "Bachelor of Technology in Computer Science and Engineering",
+    "timeline": "2022 - 2026",
+    "gpa": "9.2/10.0",
+    "achievements": [
+      "Dean's List for Academic Excellence",
+      "Winner of Inter-IIT Tech Meet 2024",
+      "Best Paper Award at International AI Conference 2024"
+    ],
+    "researchPapers": [
+      {
+        "title": "Deep Learning Approaches for Biomedical Image Segmentation",
+        "conference": "IEEE International Conference on AI in Healthcare",
+        "year": "2024",
+        "coAuthors": ["Dr. Smith", "Dr. Johnson"]
+      },
+      {
+        "title": "Novel Neural Architectures for Medical Diagnosis",
+        "conference": "International Conference on Machine Learning",
+        "year": "2024",
+        "coAuthors": ["Dr. Wilson", "Dr. Brown"]
+      }
+    ]
+  }
+]
